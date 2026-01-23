@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("🎈 My new app")
+st.title("💬 거북이 학습그룹 토론")
 st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
+    "💡팀 활동과 관련하여 아래의 주제 중 한 가지를 골라 팀원들과 토론해 보세요."
 )
